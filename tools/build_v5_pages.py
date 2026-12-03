@@ -18,7 +18,7 @@ B = os.path.join(HERE, 'v5-build')
 IMGMAP = json.load(open(os.path.join(HERE, 'v5-src', 'imgmap.json')))
 REWRITE = open(os.path.join(HERE, 'rewrite_v5.js')).read()
 PLACEHOLDERS = ['amandayan-lijiang.jpg']  # photo to come from Aman's media kit
-BREAK = 1000          # px: below this the phone layout shows
+BREAK = 800          # px: below this the phone layout shows
 SITE = 'https://outposttravel.co'
 
 PAGES = [

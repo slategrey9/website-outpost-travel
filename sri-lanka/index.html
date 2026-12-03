@@ -63,8 +63,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;family=Libre+Franklin:wght@300;400;500&amp;display=swap">
-<link rel="preload" as="image" href="/images/v5/a-blue-train-crossing-the-nine-arch-bridge-ella.jpg" media="(min-width:1000px)">
-<link rel="preload" as="image" href="/images/v5/a-blue-train-crossing-the-nine-arch-bridge-ella.jpg" media="(max-width:999px)">
+<link rel="preload" as="image" href="/images/v5/a-blue-train-crossing-the-nine-arch-bridge-ella.jpg" media="(min-width:800px)">
+<link rel="preload" as="image" href="/images/v5/a-blue-train-crossing-the-nine-arch-bridge-ella.jpg" media="(max-width:799px)">
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;background:#FFFFFF}
@@ -72,8 +72,8 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
 .v-desk,.v-mob{width:100%}
 .v-desk .frame,.v-mob .frame{margin:0 auto;overflow:hidden}
 .v-desk img,.v-mob img{max-width:none}
-@media (max-width:999px){.v-desk{display:none}}
-@media (min-width:1000px){.v-mob{display:none}}
+@media (max-width:799px){.v-desk{display:none}}
+@media (min-width:800px){.v-mob{display:none}}
 .js-menu{cursor:pointer}
 #site-menu{position:fixed;inset:0;z-index:100;background:#2E2A28;color:#F1ECE4;display:none;flex-direction:column;padding:20px 24px 40px;font-family:'Libre Franklin',system-ui,sans-serif}
 #site-menu.open{display:flex}
@@ -852,7 +852,7 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
 <script>
 (function(){
   function fit(){
-    var w=document.documentElement.clientWidth, desk=w>=1000;
+    var w=document.documentElement.clientWidth, desk=w>=800;
     var f=document.querySelector(desk?'.v-desk .frame':'.v-mob .frame');
     if(!f)return;
     f.style.zoom=desk?Math.min(w/1440,1.25):Math.min(w/390,1.6);
