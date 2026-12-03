@@ -61,3 +61,4 @@ itineraries/nz-self-drive-oct-2026-v5.html
 node_modules/
 _site/
 .cache/
+tools/v5-build/

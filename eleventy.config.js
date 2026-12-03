@@ -52,6 +52,10 @@ export default function (eleventyConfig) {
   ]) {
     eleventyConfig.addPassthroughCopy({ [f]: f });
   }
+  // v5 launch pages (built by tools/build_v5_pages.py from the canvas boards).
+  for (const dir of ["china", "nepal", "sri-lanka"]) {
+    eleventyConfig.addPassthroughCopy({ [dir]: dir });
+  }
   for (const dir of ["assets", "images", "itineraries", "presentations", "journal"]) {
     eleventyConfig.addPassthroughCopy({ [dir]: dir }, { filter: copyFilter });
   }

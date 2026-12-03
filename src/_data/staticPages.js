@@ -1,4 +1,4 @@
-// The six existing hand-written pages that belong in the sitemap and
+// The existing hand-written pages that belong in the sitemap and
 // llms.txt, exactly as listed in the old sitemap.xml. Their title and
 // description are read from the page itself, and "last modified" from git,
 // so nothing here can drift from the real page.
@@ -7,6 +7,9 @@ import { execSync } from "node:child_process";
 
 const PAGES = [
   { url: "/", file: "index.html", fallback: "2026-10-09" },
+  { url: "/china/", file: "china/index.html", fallback: "2026-12-03" },
+  { url: "/nepal/", file: "nepal/index.html", fallback: "2026-12-03" },
+  { url: "/sri-lanka/", file: "sri-lanka/index.html", fallback: "2026-12-03" },
   { url: "/about", file: "about.html", fallback: "2026-10-09" },
   { url: "/journal/", file: "journal/index.html", fallback: "2026-10-09" },
   { url: "/faq", file: "faq.html", fallback: "2026-10-09" },

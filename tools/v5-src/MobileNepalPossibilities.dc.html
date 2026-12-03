@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nepal, possibilities, phone (draft)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;family=Libre+Franklin:wght@300;400;500&amp;display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit;text-decoration:none}
+.serif{font-family:Newsreader,Georgia,serif}
+.g{padding:0 24px}
+.h2{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:38px;line-height:1.06;letter-spacing:-.012em;margin:0}
+.body{font-weight:300;font-size:18px;line-height:1.6;color:#54504B;margin:0}
+.cap{font-size:15px;font-weight:400;line-height:1.5;color:#6B655E;margin:0}
+.link{font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid #211E1C;padding-bottom:4px}
+.btn{display:flex;align-items:center;justify-content:center;height:52px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border-radius:2px}
+.row{display:flex;gap:14px;overflow-x:auto;padding:0 24px;scroll-padding:0 24px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.row>*{flex:0 0 auto;scroll-snap-align:start}
+.im{position:relative;overflow:hidden;background:#A39A8F}
+.im img{display:block;width:100%;height:100%;object-fit:cover}
+.ph{position:absolute;left:16px;right:16px;bottom:14px;font-size:14px;line-height:1.4;color:#211E1C;margin:0}
+.mo{display:grid;grid-template-columns:repeat(12,1fr);gap:4px}
+.mo .m{font-size:14px;color:#6B655E;margin:0 0 8px;text-align:center}
+.mo .b{height:10px}
+.k{display:inline-block;width:12px;height:12px;margin-right:10px;vertical-align:-1px}
+@keyframes drift{0%{transform:scale(1.04)}100%{transform:scale(1.14) translate(-3%,-1%)}}
+.loop{animation:drift 16s ease-in-out infinite alternate}
+@media (prefers-reduced-motion: reduce){.loop{animation:none}}
+</style>
+</helmet>
+<div style="width: 390px; height: 5575px; overflow: hidden; font-family: 'Libre Franklin', system-ui, sans-serif; color: #211E1C; background: #FFFFFF;">
+
+  <!-- Hero -->
+  <section style="position: relative; height: 680px; overflow: hidden; background: #2E2A28;">
+    <img class="loop" src="/_blob/02cc67c6389f210df8af1adaa6d6a615" alt="Machhapuchhre and the Annapurna range above a hill village near Pokhara" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,27,25,.42) 0%, rgba(30,27,25,0) 22%, rgba(30,27,25,0) 36%, rgba(30,27,25,.78) 100%);"></div>
+    <header style="position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; padding: 14px 14px 14px 24px; color: #FFFFFF;">
+      <span class="serif" style="font-size: 22px; font-weight: 500;">Outpost Travel</span>
+      <button aria-label="Open menu" style="background: none; border: 0; padding: 10px; color: #FFFFFF; min-width: 44px; min-height: 44px;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h18M3 16h18"></path></svg>
+      </button>
+    </header>
+    <div style="position: absolute; z-index: 2; left: 24px; right: 24px; bottom: 32px; color: #FFFFFF;">
+      <h1 class="serif" style="margin: 0 0 16px; font-weight: 500; font-size: 52px; line-height: .98; letter-spacing: -.02em;">Nepal, <em style="font-weight: 400;">from old courtyards to the snow peaks</em></h1>
+      <p style="margin: 0 0 22px; font-weight: 300; font-size: 18px; line-height: 1.5; color: #F1ECE4;">Walk the old temple squares, then fly west to wake facing the Annapurnas.</p>
+      <a href="#" class="btn" style="background: #B4532A; color: #FFFFFF;">Start planning</a>
+      <p class="cap" style="color: #F1ECE4; margin-top: 16px;">Machhapuchhre, above the hills near Pokhara</p>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="g" style="padding-top: 72px; padding-bottom: 80px;">
+    <h2 class="serif" style="margin: 0 0 24px; font-weight: 400; font-size: 36px; line-height: 1.08; letter-spacing: -.01em;">Old cities in the valley, <em>the Himalaya a short flight west</em></h2>
+    <p class="body">Begin among the temples of Bhaktapur and Patan, then fly to Pokhara for the mountains or go south to Chitwan for the jungle. It suits a first visit to the Himalaya, as you can face the peaks without trekking at altitude.</p>
+  </section>
+
+  <!-- Ways into Nepal: swipe -->
+  <section style="padding-bottom: 80px;">
+    <div class="g" style="margin-bottom: 28px;">
+      <h2 class="h2" style="margin-bottom: 14px;">Ways into Nepal</h2>
+      <p class="body">Build a trip around one or two of these.</p>
+    </div>
+    <div class="row">
+      <sc-for list="{{themes}}" as="t" hint-placeholder-count="5">
+        <article style="width: 286px;">
+          <div class="im" style="width: 286px; height: 340px;">
+            <sc-if value="{{t.img}}"><img src="{{t.img}}" alt="{{t.alt}}"></sc-if>
+            <sc-if value="{{t.ph}}"><p class="ph">{{t.ph}}</p></sc-if>
+          </div>
+          <h3 class="serif" style="margin: 16px 0 8px; font-weight: 400; font-size: 26px; line-height: 1.1;">{{t.name}}</h3>
+          <p class="cap" style="font-size: 16px; color: #54504B;">{{t.line}}</p>
+        </article>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- Where to go -->
+  <section class="g" style="padding-bottom: 80px;">
+    <h2 class="h2" style="margin-bottom: 32px;">Where to go</h2>
+    <sc-for list="{{regions}}" as="r" hint-placeholder-count="3">
+      <div style="margin-bottom: 36px;">
+        <h3 class="serif" style="margin: 0 0 10px; font-weight: 400; font-size: 28px; line-height: 1.1;">{{r.name}}</h3>
+        <p class="body" style="margin-bottom: 10px;">{{r.line}}</p>
+        <p class="cap" style="color: #6F655C;">{{r.stay}}</p>
+      </div>
+    </sc-for>
+  </section>
+
+  <!-- Ideas to start from -->
+  <section class="g" style="padding-bottom: 80px;">
+    <h2 class="h2" style="margin-bottom: 14px;">Ideas to start from</h2>
+    <p class="body" style="margin-bottom: 36px;">Each is a rough shape for a first conversation. We change the nights and the hotels around you.</p>
+    <sc-for list="{{ideas}}" as="d" hint-placeholder-count="3">
+      <article style="margin-bottom: 44px;">
+        <p class="serif" style="margin: 0 0 8px; font-style: italic; font-size: 19px; color: #5E2A44;">{{d.when}}</p>
+        <h3 class="serif" style="margin: 0 0 10px; font-weight: 400; font-size: 28px; line-height: 1.1;">{{d.title}}</h3>
+        <p class="cap" style="margin-bottom: 12px; color: #6F655C;">{{d.route}}</p>
+        <p class="body" style="margin-bottom: 18px;">{{d.line}}</p>
+        <a href="#" class="link">Start from this idea</a>
+      </article>
+    </sc-for>
+  </section>
+
+  <!-- A sample of hotels we work with: swipe -->
+  <section style="padding-bottom: 80px;">
+    <div class="g" style="margin-bottom: 28px;">
+      <h2 class="h2" style="margin-bottom: 14px;">A sample of hotels we work with</h2>
+      <p class="body">From courtyard hotels in the valley to a lodge on the edge of the jungle.</p>
+    </div>
+    <div class="row">
+      <sc-for list="{{hotels}}" as="h" hint-placeholder-count="4">
+        <a href="#" style="width: 300px;">
+          <img src="{{h.img}}" alt="{{h.alt}}" style="width: 300px; height: 210px; object-fit: cover; display: block;">
+          <h3 class="serif" style="margin: 16px 0 4px; font-weight: 400; font-size: 24px; line-height: 1.12;">{{h.name}}</h3>
+          <p class="cap" style="margin-bottom: 8px;">{{h.place}}</p>
+          <p class="cap" style="font-size: 16px; color: #54504B;">{{h.line}}</p>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- When to go -->
+  <section class="g" style="padding-bottom: 80px;">
+    <h2 class="h2" style="margin-bottom: 20px;">When to go</h2>
+    <p class="body" style="margin-bottom: 16px;">Nepal works all year round, except in the summer monsoon.</p>
+    <p class="body" style="margin-bottom: 32px;">December and January are quieter, as many travellers expect the cold. Unless you plan to trek at high altitude, it is a good time to go, with fewer crowds.</p>
+    <div class="mo">
+      <sc-for list="{{months}}" as="m" hint-placeholder-count="12">
+        <div>
+          <p class="m">{{m.i}}</p>
+          <div class="b" style="background: {{m.c}};"></div>
+        </div>
+      </sc-for>
+    </div>
+    <p class="cap" style="margin-top: 20px; line-height: 2;"><span class="k" style="background: #2E2A28;"></span>Good to go<br><span class="k" style="background: #A39A8F;"></span>Quieter and cooler<br><span class="k" style="background: #F2EFEB;"></span>Monsoon, June to September</p>
+  </section>
+
+  <!-- Enquire -->
+  <section class="g" style="background: #2E2A28; color: #FFFFFF; padding-top: 80px; padding-bottom: 80px;">
+    <h2 class="serif" style="margin: 0 0 18px; font-weight: 400; font-size: 40px; line-height: 1.04;">Tell us what you would like from Nepal</h2>
+    <p style="margin: 0 0 32px; font-weight: 300; font-size: 18px; line-height: 1.6; color: #A39A8F;">Send your dates and who is travelling, and we will come back with a first shape for the trip.</p>
+    <a href="#" class="btn" style="background: #FFFFFF; color: #211E1C; margin-bottom: 12px;">Start planning</a>
+    <a href="#" class="btn" style="border: 1px solid rgba(255,255,255,.7);">WhatsApp us</a>
+  </section>
+  <footer class="g" style="padding-top: 28px; padding-bottom: 32px;">
+    <p class="cap">An independent affiliate of Alchemist Travel and Virtuoso</p>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":5575}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      themes: [
+        { name: 'The temple towns of the valley', line: 'Walk the Durbar Squares of Bhaktapur and Patan among pagoda temples and carved windows, then sleep inside the old town at Bhaktapur.', img: '/_blob/74aeae974653048e77b3a1da98816bc4', alt: 'Pagoda temples on Bhaktapur Durbar Square', ph: '' },
+        { name: 'Lodge to lodge in the Annapurna foothills', line: 'Walk village to village through Ghandruk and Landruk, sleeping in lodges, with Annapurna South above the stone roofs.', img: '/_blob/e39b652e6de1003d626ec56f934d6139', alt: 'Stone houses in Ghandruk below Annapurna South at dusk', ph: '' },
+        { name: 'Chitwan by jeep and on foot', line: 'Head into Chitwan National Park by jeep and on foot, then return to a lodge built like a Tharu longhouse.', img: '/_blob/8543da45db92d296a27bc2ae460d912d', alt: 'A one-horned rhino on a forest track in Chitwan National Park', ph: '' },
+        { name: 'Down the Seti River', line: 'Raft the Seti River on the way south from Pokhara, and spend a night at a camp on its banks.', img: '/_blob/d03f15d02377e3969d41fe621065dfc3', alt: 'Rafting on a river in Nepal', ph: '' },
+        { name: 'The high peaks from the air', line: 'Take a mountain flight from Kathmandu along the Himalaya, with Everest outside the window on a clear morning.', img: '/_blob/b51e3761ccdbf25a44d6842a8b0743d6', alt: 'Mount Everest under a clear sky', ph: '' }
+      ],
+      regions: [
+        { name: 'The Kathmandu Valley', line: 'Kathmandu, Patan and Bhaktapur, each with its own Durbar Square of temples and palaces.', stay: 'Stay at Dwarika’s Hotel or The Nanee' },
+        { name: 'Pokhara and the Annapurna foothills', line: 'A lakeside town below Machhapuchhre, a short flight west of Kathmandu, and the starting point for walks into the foothills.', stay: 'Stay at Tiger Mountain Pokhara Lodge' },
+        { name: 'Chitwan and the southern lowlands', line: 'Sal forest and grassland along Nepal’s southern edge, protected as Chitwan National Park.', stay: 'Stay at Tiger Tops Tharu Lodge' }
+      ],
+      ideas: [
+        { when: 'Five nights', title: 'The Kathmandu Valley', route: 'Kathmandu, then Bhaktapur', line: 'Walk the Durbar Squares of Kathmandu and Patan, then move to Bhaktapur and stay inside the old town.' },
+        { when: 'Eight nights', title: 'From the valley to the jungle', route: 'Kathmandu, Bhaktapur, Pokhara, Chitwan', line: 'Fly west to a ridge above Pokhara and watch the light come up on Machhapuchhre. Finish in Chitwan, going into the national park by jeep and on foot.' },
+        { when: 'Eleven nights', title: 'Through the Annapurna foothills to Chitwan', route: 'Kathmandu, four nights on foot via Ghandruk and Landruk, Pokhara, the Seti River, Chitwan', line: 'Walk lodge to lodge for four nights, raft the Seti River, then head into Chitwan National Park.' }
+      ],
+      hotels: [
+        { name: 'Dwarika’s Hotel', place: 'Kathmandu', line: 'Brick courtyards where carved beams saved from fallen palaces frame the doorways.', img: '/_blob/a3786f0789a6547f182ca13e6d7b6954', alt: 'Courtyard with a carved wooden pillar at Dwarika’s Hotel, Kathmandu' },
+        { name: 'The Nanee', place: 'Bhaktapur, Kathmandu Valley', line: 'Rooms around open courtyards in the heart of Bhaktapur, in a building inspired by the Nyatapola Temple.', img: '/_blob/0a577398378376fd713ba56e002ec78b', alt: 'Brick and concrete courtyard walls at The Nanee, Bhaktapur' },
+        { name: 'Tiger Mountain Pokhara Lodge', place: 'Above the Pokhara Valley', line: 'Cottages set out like a Nepali village, on a ridge 1,000 feet above the valley.', img: '/_blob/6b0e7fd2675b88e860f45977c48b8bd2', alt: 'The Annapurna range seen from the terrace at Tiger Mountain Pokhara Lodge' },
+        { name: 'Tiger Tops Tharu Lodge', place: 'On the edge of Chitwan', line: 'Twelve rooms built from local materials in the style of a Tharu longhouse.', img: '/_blob/37bcb122bd85799d8b88b7097ea2a19d', alt: 'A room with a thatched ceiling at Tiger Tops Tharu Lodge' }
+      ],
+      months: [
+        { i: 'J', c: '#A39A8F' }, { i: 'F', c: '#2E2A28' }, { i: 'M', c: '#2E2A28' }, { i: 'A', c: '#2E2A28' },
+        { i: 'M', c: '#2E2A28' }, { i: 'J', c: '#F2EFEB' }, { i: 'J', c: '#F2EFEB' }, { i: 'A', c: '#F2EFEB' },
+        { i: 'S', c: '#F2EFEB' }, { i: 'O', c: '#2E2A28' }, { i: 'N', c: '#2E2A28' }, { i: 'D', c: '#A39A8F' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

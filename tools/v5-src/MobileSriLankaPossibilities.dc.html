@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sri Lanka, possibilities, phone (draft)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;family=Libre+Franklin:wght@300;400;500&amp;display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit;text-decoration:none}
+.serif{font-family:Newsreader,Georgia,serif}
+.g{padding:0 24px}
+.h2{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:38px;line-height:1.06;letter-spacing:-.012em;margin:0}
+.body{font-weight:300;font-size:18px;line-height:1.6;color:#54504B;margin:0}
+.cap{font-size:15px;font-weight:400;line-height:1.5;color:#6B655E;margin:0}
+.link{font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid #211E1C;padding-bottom:4px}
+.btn{display:flex;align-items:center;justify-content:center;height:52px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border-radius:2px}
+.row{display:flex;gap:14px;overflow-x:auto;padding:0 24px;scroll-padding:0 24px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.row>*{flex:0 0 auto;scroll-snap-align:start}
+.im{position:relative;overflow:hidden;background:#A39A8F}
+.im img{display:block;width:100%;height:100%;object-fit:cover}
+.ph{position:absolute;left:16px;right:16px;bottom:14px;font-size:14px;line-height:1.4;color:#211E1C;margin:0}
+.mo{display:grid;grid-template-columns:repeat(12,1fr);gap:4px}
+.mo .m{font-size:14px;color:#6B655E;margin:0 0 8px;text-align:center}
+.mo .b{height:10px}
+.k{display:inline-block;width:12px;height:12px;margin-right:10px;vertical-align:-1px}
+@keyframes drift{0%{transform:scale(1.04)}100%{transform:scale(1.14) translate(-3%,-1%)}}
+.loop{animation:drift 16s ease-in-out infinite alternate}
+@media (prefers-reduced-motion: reduce){.loop{animation:none}}
+</style>
+</helmet>
+<div style="width: 390px; height: 5816px; overflow: hidden; font-family: 'Libre Franklin', system-ui, sans-serif; color: #211E1C; background: #FFFFFF;">
+
+  <!-- Hero -->
+  <section style="position: relative; height: 680px; overflow: hidden; background: #2E2A28;">
+    <img class="loop" src="/_blob/4f86acfca2be2a8ce212c421aa2784bb" alt="A blue train crossing the Nine Arch Bridge, Ella" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,27,25,.42) 0%, rgba(30,27,25,0) 22%, rgba(30,27,25,0) 36%, rgba(30,27,25,.78) 100%);"></div>
+    <header style="position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; padding: 14px 14px 14px 24px; color: #FFFFFF;">
+      <span class="serif" style="font-size: 22px; font-weight: 500;">Outpost Travel</span>
+      <button aria-label="Open menu" style="background: none; border: 0; padding: 10px; color: #FFFFFF; min-width: 44px; min-height: 44px;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h18M3 16h18"></path></svg>
+      </button>
+    </header>
+    <div style="position: absolute; z-index: 2; left: 24px; right: 24px; bottom: 32px; color: #FFFFFF;">
+      <h1 class="serif" style="margin: 0 0 16px; font-weight: 500; font-size: 52px; line-height: .98; letter-spacing: -.02em;">Sri Lanka, <em style="font-weight: 400;">from the tea hills to the sea</em></h1>
+      <p style="margin: 0 0 22px; font-weight: 300; font-size: 18px; line-height: 1.5; color: #F1ECE4;">Ride the hill train into the tea country, then follow the season to the coast.</p>
+      <a href="#" class="btn" style="background: #B4532A; color: #FFFFFF;">Start planning</a>
+      <p class="cap" style="color: #F1ECE4; margin-top: 16px;">The Nine Arch Bridge, Ella</p>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="g" style="padding-top: 72px; padding-bottom: 80px;">
+    <h2 class="serif" style="margin: 0 0 24px; font-weight: 400; font-size: 36px; line-height: 1.08; letter-spacing: -.01em;">Tea hills in the middle, <em>a coast in season on either side</em></h2>
+    <p class="body">Climb into the hill country past Kandy and the tea estates, then come down to whichever coast suits the month. Seven nights is enough for both the hills and the sea.</p>
+  </section>
+
+  <!-- Ways into Sri Lanka: swipe -->
+  <section style="padding-bottom: 80px;">
+    <div class="g" style="margin-bottom: 28px;">
+      <h2 class="h2" style="margin-bottom: 14px;">Ways into Sri Lanka</h2>
+      <p class="body">Most trips here mix two or three of these.</p>
+    </div>
+    <div class="row">
+      <sc-for list="{{themes}}" as="t" hint-placeholder-count="6">
+        <article style="width: 286px;">
+          <div class="im" style="width: 286px; height: 340px;">
+            <sc-if value="{{t.img}}"><img src="{{t.img}}" alt="{{t.alt}}"></sc-if>
+            <sc-if value="{{t.ph}}"><p class="ph">{{t.ph}}</p></sc-if>
+          </div>
+          <h3 class="serif" style="margin: 16px 0 8px; font-weight: 400; font-size: 26px; line-height: 1.1;">{{t.name}}</h3>
+          <p class="cap" style="font-size: 16px; color: #54504B;">{{t.line}}</p>
+        </article>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- Where to go -->
+  <section class="g" style="padding-bottom: 80px;">
+    <h2 class="h2" style="margin-bottom: 32px;">Where to go</h2>
+    <sc-for list="{{regions}}" as="r" hint-placeholder-count="5">
+      <div style="margin-bottom: 36px;">
+        <h3 class="serif" style="margin: 0 0 10px; font-weight: 400; font-size: 28px; line-height: 1.1;">{{r.name}}</h3>
+        <p class="body" style="margin-bottom: 10px;">{{r.line}}</p>
+        
+      </div>
+    </sc-for>
+  </section>
+
+  <!-- Ideas to start from -->
+  <section class="g" style="padding-bottom: 80px;">
+    <h2 class="h2" style="margin-bottom: 14px;">Ideas to start from</h2>
+    <p class="body" style="margin-bottom: 36px;">Three rough shapes to react to. We move the nights and the hotels until they fit you.</p>
+    <sc-for list="{{ideas}}" as="d" hint-placeholder-count="3">
+      <article style="margin-bottom: 44px;">
+        <p class="serif" style="margin: 0 0 8px; font-style: italic; font-size: 19px; color: #5E2A44;">{{d.when}}</p>
+        <h3 class="serif" style="margin: 0 0 10px; font-weight: 400; font-size: 28px; line-height: 1.1;">{{d.title}}</h3>
+        <p class="cap" style="margin-bottom: 12px; color: #6F655C;">{{d.route}}</p>
+        <p class="body" style="margin-bottom: 18px;">{{d.line}}</p>
+        <a href="#" class="link">Start from this idea</a>
+      </article>
+    </sc-for>
+  </section>
+
+  <!-- A sample of hotels we work with: swipe -->
+  <section style="padding-bottom: 80px;">
+    <div class="g" style="margin-bottom: 28px;">
+      <h2 class="h2" style="margin-bottom: 14px;">A sample of hotels we work with</h2>
+      <p class="body">A merchant’s house in Galle Fort, a tea bungalow and a private villa near Kandy.</p>
+    </div>
+    <div class="row">
+      <sc-for list="{{hotels}}" as="h" hint-placeholder-count="3">
+        <a href="#" style="width: 300px;">
+          <img src="{{h.img}}" alt="{{h.alt}}" style="width: 300px; height: 210px; object-fit: cover; display: block;">
+          <h3 class="serif" style="margin: 16px 0 4px; font-weight: 400; font-size: 24px; line-height: 1.12;">{{h.name}}</h3>
+          <p class="cap" style="margin-bottom: 8px;">{{h.place}}</p>
+          <p class="cap" style="font-size: 16px; color: #54504B;">{{h.line}}</p>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- When to go -->
+  <section class="g" style="padding-bottom: 80px;">
+    <h2 class="h2" style="margin-bottom: 20px;">When to go</h2>
+    <p class="body" style="margin-bottom: 16px;">It depends on which coast you want. Late November to April suits the south and west, and May to September the east.</p>
+    <p class="body" style="margin-bottom: 32px;">Leave out October, when the monsoon rains are at their heaviest.</p>
+    <p class="cap" style="color: #211E1C; margin-bottom: 10px;">South and west coasts</p>
+    <div class="mo" style="margin-bottom: 24px;">
+      <sc-for list="{{south}}" as="m" hint-placeholder-count="12">
+        <div>
+          <p class="m">{{m.i}}</p>
+          <div class="b" style="background: {{m.c}};"></div>
+        </div>
+      </sc-for>
+    </div>
+    <p class="cap" style="color: #211E1C; margin-bottom: 10px;">East coast</p>
+    <div class="mo">
+      <sc-for list="{{east}}" as="m" hint-placeholder-count="12">
+        <div>
+          <p class="m">{{m.i}}</p>
+          <div class="b" style="background: {{m.c}};"></div>
+        </div>
+      </sc-for>
+    </div>
+    <p class="cap" style="margin-top: 20px; line-height: 2;"><span class="k" style="background: #2E2A28;"></span>In season<br><span class="k" style="background: #A39A8F;"></span>From late November<br><span class="k" style="background: #F2EFEB;"></span>Out of season</p>
+  </section>
+
+  <!-- Enquire -->
+  <section class="g" style="background: #2E2A28; color: #FFFFFF; padding-top: 80px; padding-bottom: 80px;">
+    <h2 class="serif" style="margin: 0 0 18px; font-weight: 400; font-size: 40px; line-height: 1.04;">Tell us when you’d like to go, and we’ll suggest the coast</h2>
+    <p style="margin: 0 0 32px; font-weight: 300; font-size: 18px; line-height: 1.6; color: #A39A8F;">Send your dates and who is travelling, and we will come back with a first shape for the trip.</p>
+    <a href="#" class="btn" style="background: #FFFFFF; color: #211E1C; margin-bottom: 12px;">Start planning</a>
+    <a href="#" class="btn" style="border: 1px solid rgba(255,255,255,.7);">WhatsApp us</a>
+  </section>
+  <footer class="g" style="padding-top: 28px; padding-bottom: 32px;">
+    <p class="cap">An independent affiliate of Alchemist Travel and Virtuoso</p>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":5816}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      themes: [
+        { name: 'Tea country and the hill train', line: 'Ride the train out of Hatton through the tea estates, then take tea on the terrace at Camellia Hills, above the Castlereagh reservoir.', img: '/_blob/1a593d64d3ab6c21e6f226e5f1ebc1a4', alt: 'The terrace at Camellia Hills above the Castlereagh reservoir, Dickoya', ph: '' },
+        { name: 'Adam’s Peak at sunrise', line: 'Climb through the night with the pilgrims to stand on the summit of Adam’s Peak as the sun comes up. The climb runs from December to May.', img: '/_blob/46528b7774e94c00dee1ae54c66a98d9', alt: 'Sunrise from the summit of Adam’s Peak', ph: '' },
+        { name: 'Kandy and the Temple of the Tooth', line: 'Stop at the Temple of the Tooth on the drive up into the hills.', img: '/_blob/818eac27e871b18c46f689601ed7c939', alt: 'The Temple of the Tooth, Kandy', ph: '' },
+        { name: 'Galle Fort', line: 'Walk the old streets of the Dutch fort with a heritage guide, then try the loom at a handloom mill.', img: '/_blob/f3adefcf5fd26666adfdbbfb58ec1e44', alt: 'The lighthouse and the Meeran Mosque on the ramparts of Galle Fort', ph: '' },
+        { name: 'Leopards in Yala', line: 'Go out at first light by jeep to look for leopard in Yala National Park.', img: '/_blob/1d29b9b79ce651fedf7013afc70c1f8a', alt: 'A leopard crossing open ground in Yala National Park', ph: '' },
+        { name: 'The ancient cities', line: 'Climb the rock fortress of Sigiriya, then walk the ruined royal city of Polonnaruwa and the cave temples of Dambulla.', img: '/_blob/71d8651cd0c48a39189e45844ea25fe8', alt: 'The Sigiriya rock fortress above the forest', ph: '' }
+      ],
+      regions: [
+        { name: 'Colombo and the west coast', line: 'Land in Colombo and spend your first night near the airport or in the city.' },
+        { name: 'Kandy and the Cultural Triangle', line: 'The Temple of the Tooth in Kandy, with Sigiriya, Dambulla and Polonnaruwa a few hours north.' },
+        { name: 'The hill country', line: 'Tea estates around Hatton, Dickoya, Nuwara Eliya and Ella, linked by the hill train and the Pekoe Trail.' },
+        { name: 'Galle and the south coast', line: 'The old Dutch fort at Galle, and the coast either side of it. Go from late November to April.' },
+        { name: 'The east coast', line: 'The coast to head for from May to September, when the weather is better here than in the south.' }
+      ],
+      ideas: [
+        { when: 'Seven nights', title: 'Tea country on foot', route: 'Colombo, Dickoya, Nuwara Eliya, Ella, Galle Fort', line: 'Climb Adam’s Peak through the night, ride the train out of Hatton and hike up Ella Rock. Finish inside the walls of Galle Fort.' },
+        { when: 'Seven nights', title: 'Kandy, the tea estates and Galle Fort', route: 'Colombo, Nuwara Eliya, Dickoya, Galle Fort', line: 'Stop at the Temple of the Tooth on the way up, walk a stretch of the Pekoe Trail, then spend two nights in Galle Fort.' },
+        { when: 'Ten nights', title: 'From the ancient cities to the south coast', route: 'Colombo, Sigiriya, Digana, Ella, Galle Fort', line: 'Add the ancient cities to the north, then take the whole of a six-bedroom villa near Kandy for your family or friends.' }
+      ],
+      hotels: [
+        { name: 'Fort Bazaar', place: 'Galle Fort', line: 'A spice merchant’s house inside the fort walls, now 18 rooms around a central courtyard.', img: '/_blob/b155ff49ed5b4292e05f0136260bcc07', alt: 'The courtyard at Fort Bazaar, Galle Fort' },
+        { name: 'Nine Skies', place: 'Ella, hill country', line: 'Walk in along the Pekoe Trail to a five-bedroom tea bungalow above the hills around Ella.', img: '/_blob/63fb1aea3e56bb70c726286ff7c5bbe8', alt: 'Nine Skies tea bungalow and pool in the hills near Ella' },
+        { name: 'Ishq Digana', place: 'Digana, Kandy', line: 'A six-bedroom villa by the architect Channa Daswatte, taken as a whole, within the Victoria Golf Club.', img: '/_blob/ff3d605baa8df09adca84f2adf396048', alt: 'The living room at Ishq Digana, open to a terrace and the hills near Kandy' }
+      ],
+      south: [
+        { i: 'J', c: '#2E2A28' }, { i: 'F', c: '#2E2A28' }, { i: 'M', c: '#2E2A28' }, { i: 'A', c: '#2E2A28' },
+        { i: 'M', c: '#F2EFEB' }, { i: 'J', c: '#F2EFEB' }, { i: 'J', c: '#F2EFEB' }, { i: 'A', c: '#F2EFEB' },
+        { i: 'S', c: '#F2EFEB' }, { i: 'O', c: '#F2EFEB' }, { i: 'N', c: '#A39A8F' }, { i: 'D', c: '#2E2A28' }
+      ],
+      east: [
+        { i: 'J', c: '#F2EFEB' }, { i: 'F', c: '#F2EFEB' }, { i: 'M', c: '#F2EFEB' }, { i: 'A', c: '#F2EFEB' },
+        { i: 'M', c: '#2E2A28' }, { i: 'J', c: '#2E2A28' }, { i: 'J', c: '#2E2A28' }, { i: 'A', c: '#2E2A28' },
+        { i: 'S', c: '#2E2A28' }, { i: 'O', c: '#F2EFEB' }, { i: 'N', c: '#F2EFEB' }, { i: 'D', c: '#F2EFEB' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

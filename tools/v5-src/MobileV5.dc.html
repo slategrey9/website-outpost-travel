@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>China, phone (v5)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;family=Libre+Franklin:wght@300;400;500&amp;display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit;text-decoration:none}
+.serif{font-family:Newsreader,Georgia,serif}
+.g{padding:0 24px}
+.h2{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:38px;line-height:1.06;letter-spacing:-.012em;margin:0}
+.body{font-weight:300;font-size:18px;line-height:1.6;color:#54504B;margin:0}
+.cap{font-size:15px;font-weight:400;line-height:1.5;color:#6B655E;margin:0}
+.link{font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid #211E1C;padding-bottom:4px}
+.btn{display:flex;align-items:center;justify-content:center;height:52px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border-radius:2px}
+.row{display:flex;gap:14px;overflow-x:auto;padding:0 24px;scroll-padding:0 24px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.row>*{flex:0 0 auto;scroll-snap-align:start}
+.list{list-style:none;margin:0;padding:0}
+.list li{font-weight:300;font-size:18px;line-height:1.5;color:#54504B;padding:4px 0}
+@keyframes drift{0%{transform:scale(1.04)}100%{transform:scale(1.14) translate(-3%,-1%)}}
+.loop{animation:drift 16s ease-in-out infinite alternate}
+@media (prefers-reduced-motion: reduce){.loop{animation:none}}
+</style>
+</helmet>
+<div style="width: 390px; height: 9108px; overflow: hidden; font-family: 'Libre Franklin', system-ui, sans-serif; color: #211E1C; background: #FFFFFF;">
+
+  <!-- Hero -->
+  <section style="position: relative; height: 680px; overflow: hidden; background: #2E2A28;">
+    <img class="loop" src="/_blob/50972cc92fc7f5e85161239c2701eed1" alt="Karst peaks along the Li River, Guangxi" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,27,25,.42) 0%, rgba(30,27,25,0) 22%, rgba(30,27,25,0) 45%, rgba(30,27,25,.7) 100%);"></div>
+    <header style="position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; padding: 14px 14px 14px 24px; color: #FFFFFF;">
+      <span class="serif" style="font-size: 22px; font-weight: 500;">Outpost Travel</span>
+      <button aria-label="Open menu" style="background: none; border: 0; padding: 10px; color: #FFFFFF; min-width: 44px; min-height: 44px;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h18M3 16h18"></path></svg>
+      </button>
+    </header>
+    <div style="position: absolute; z-index: 2; left: 24px; right: 24px; bottom: 32px; color: #FFFFFF;">
+      <h1 class="serif" style="margin: 0 0 22px; font-weight: 500; font-size: 52px; line-height: .98; letter-spacing: -.02em;">Exploring China, <em style="font-weight: 400;">one layer at a time</em></h1>
+      <a href="#" class="btn" style="background: #B4532A; color: #FFFFFF;">Start planning</a>
+      <p class="cap" style="color: #F1ECE4; margin-top: 16px;">The Li River, Guangxi</p>
+    </div>
+  </section>
+
+  <!-- Statement -->
+  <section class="g" style="padding-top: 72px; padding-bottom: 88px;">
+    <h2 class="serif" style="margin: 0 0 24px; font-weight: 400; font-size: 36px; line-height: 1.08; letter-spacing: -.01em;">You’ve seen the cities and sampled the dim sum. <em>This is the China that comes after.</em></h2>
+    <p class="body" style="margin-bottom: 40px;">Our journeys in China begin where most tours turn back: in villages where Naxi elders still write in a pictographic script, and on the old tea road north into Tibet.</p>
+    <img src="/_blob/de261efbe2c7ae2e59a61086dc3b8fef" alt="Naxi elder in a traditional headdress, Lijiang" style="width: 100%; height: 420px; object-fit: cover; display: block;">
+    <p class="cap" style="margin-top: 10px;">Baisha village, north of Lijiang</p>
+  </section>
+
+  <!-- Where to go: swipe -->
+  <section style="padding-bottom: 96px;">
+    <div class="g" style="margin-bottom: 28px;">
+      <h2 class="h2" style="margin-bottom: 14px;">Where to go</h2>
+      <p class="body">Five regions, each a short domestic flight from the next.</p>
+    </div>
+    <div class="row">
+      <sc-for list="{{regions}}" as="r" hint-placeholder-count="5">
+        <a href="#" style="width: 272px;">
+          <img src="{{r.img}}" alt="{{r.alt}}" style="width: 272px; height: 340px; object-fit: cover; display: block;">
+          <h3 class="serif" style="margin: 16px 0 6px; font-weight: 400; font-size: 26px;">{{r.name}}</h3>
+          <p class="cap" style="font-size: 16px;">{{r.line}}</p>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- Ways into China: swipe, one card per thread -->
+  <section style="padding-bottom: 96px;">
+    <div class="g" style="margin-bottom: 28px;">
+      <h2 class="h2" style="margin-bottom: 14px;">Ways into China</h2>
+    </div>
+    <div class="row">
+      <sc-for list="{{themes}}" as="t" hint-placeholder-count="5">
+        <div style="width: 272px;">
+          <img src="{{t.img2}}" alt="{{t.alt2}}" style="width: 272px; height: 220px; object-fit: cover; display: block;">
+          <h3 class="serif" style="margin: 16px 0 8px; font-weight: 400; font-size: 28px;">{{t.name}}</h3>
+          <p class="cap" style="font-size: 16px; margin-bottom: 10px;">{{t.line}}</p>
+          <p class="cap" style="color: #5E2A44; font-weight: 500;">{{t.journeys}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- Journeys -->
+  <section class="g" style="padding-bottom: 40px;">
+    <h2 class="h2" style="margin-bottom: 14px;">Five private journeys to start from</h2>
+    <p class="body" style="margin-bottom: 36px;">Each journey is a starting point. We tailor every one to your dates and the people you travel with.</p>
+    <a href="MobileJourneyV5.dc.html" style="display: block; margin-bottom: 56px;">
+      <img src="{{feature.img}}" alt="{{feature.alt}}" style="width: 100%; height: 300px; object-fit: cover; display: block;">
+      <p class="serif" style="margin: 18px 0 8px; font-style: italic; font-size: 19px; color: #5E2A44;">{{feature.when}}</p>
+      <h3 class="serif" style="margin: 0 0 12px; font-weight: 400; font-size: 30px; line-height: 1.08;">{{feature.title}}</h3>
+      <p class="body" style="margin-bottom: 22px;">{{feature.line}}</p>
+      <span class="link">See the journey</span>
+    </a>
+    <sc-for list="{{journeys}}" as="j" hint-placeholder-count="4">
+      <a href="#" style="display: block; margin-bottom: 52px;">
+        <img src="{{j.img}}" alt="{{j.alt}}" style="width: 100%; height: 240px; object-fit: cover; display: block;">
+        <p class="serif" style="margin: 16px 0 6px; font-style: italic; font-size: 18px; color: #5E2A44;">{{j.when}}</p>
+        <h3 class="serif" style="margin: 0 0 10px; font-weight: 400; font-size: 26px; line-height: 1.1;">{{j.title}}</h3>
+        <p class="body" style="font-size: 18px;">{{j.line}}</p>
+      </a>
+    </sc-for>
+  </section>
+
+  <!-- Where you'll sleep: swipe, landscape photos -->
+  <section style="padding-bottom: 96px;">
+    <div class="g" style="margin-bottom: 28px;">
+      <h2 class="h2" style="margin-bottom: 14px;">Where you’ll sleep</h2>
+      <p class="body">A sample of the hotels we work with in China, each one we know well.</p>
+    </div>
+    <div class="row">
+      <sc-for list="{{hotels}}" as="h" hint-placeholder-count="6">
+        <a href="#" style="width: 300px;">
+          <img src="{{h.img}}" alt="{{h.alt}}" style="width: 300px; height: 200px; object-fit: cover; display: block;">
+          <h3 class="serif" style="margin: 16px 0 4px; font-weight: 400; font-size: 24px; line-height: 1.12;">{{h.name}}</h3>
+          <p class="cap" style="margin-bottom: 8px;">{{h.place}}</p>
+          <p class="cap" style="font-size: 16px;">{{h.line}}</p>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- What our clients say -->
+  <section class="g" style="padding-bottom: 96px;">
+    <h2 class="h2" style="margin-bottom: 28px;">What our clients say</h2>
+    <img src="/_blob/ad2339400529a9bd677efac643fd457e" alt="Hotel Húsafell under the northern lights, west Iceland" style="width: 100%; height: 360px; object-fit: cover; display: block;">
+    <p class="cap" style="margin-top: 10px; margin-bottom: 28px;">Hotel Húsafell, west Iceland</p>
+    <blockquote class="serif" style="margin: 0 0 22px; font-size: 23px; line-height: 1.34;">“We wanted Iceland’s quieter places, where we could be surrounded by wilderness, sometimes with just the two of us and our guide. Kristin understood what we were looking for.”</blockquote>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <p class="cap" style="color: #211E1C;">Jeanette C. and Brandon Y., Singapore<br><span style="color: #6B655E;">Iceland, October 2026</span></p>
+      <a href="#" aria-label="Next story" style="flex: 0 0 52px; height: 52px; background: #B4532A; color: #FFFFFF; display: flex; align-items: center; justify-content: center;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Before you go -->
+  <section class="g" style="padding-bottom: 88px;">
+    <h2 class="h2" style="margin-bottom: 32px;">Before you go, read</h2>
+    <sc-for list="{{books}}" as="b" hint-placeholder-count="2">
+      <article style="margin-bottom: 36px;">
+        <h3 class="serif" style="margin: 0 0 4px; font-weight: 400; font-style: italic; font-size: 26px;">{{b.title}}</h3>
+        <p class="cap" style="margin-bottom: 12px;">{{b.author}}</p>
+        <p class="body" style="font-size: 18px;">{{b.line}}</p>
+      </article>
+    </sc-for>
+  </section>
+
+  <!-- Journal -->
+  <a href="#" style="display: block; position: relative; height: 520px; overflow: hidden; background: #2E2A28;">
+    <img src="/_blob/cdb20639da7f0b277d2313efb4cef793" alt="Snow peaks above a trail in northwest Yunnan" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,27,25,0) 35%, rgba(30,27,25,.74) 100%);"></div>
+    <div style="position: absolute; left: 24px; right: 24px; bottom: 40px; color: #FFFFFF;">
+      <h2 class="serif" style="margin: 0 0 22px; font-weight: 400; font-size: 38px; line-height: 1.04;">Walking the old tea road north of Lijiang</h2>
+      <span class="link" style="border-bottom-color: #FFFFFF;">Read the piece</span>
+    </div>
+  </a>
+
+  <!-- Enquire -->
+  <section class="g" style="background: #2E2A28; color: #FFFFFF; padding-top: 80px; padding-bottom: 80px;">
+    <h2 class="serif" style="margin: 0 0 36px; font-weight: 400; font-size: 40px; line-height: 1.04;">Tell us where in China you’d like to go next</h2>
+    <a href="#" class="btn" style="background: #FFFFFF; color: #211E1C; margin-bottom: 12px;">Start planning</a>
+    <a href="#" class="btn" style="border: 1px solid rgba(255,255,255,.7);">WhatsApp us</a>
+  </section>
+  <footer class="g" style="padding-top: 28px; padding-bottom: 32px;">
+    <p class="cap">An independent affiliate of Alchemist Travel and Virtuoso</p>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":9108}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      regions: [
+        { name: 'Yunnan', line: 'Travel from Dali and Lijiang to Shangri-La, past Tiger Leaping Gorge and Jade Dragon Snow Mountain.', img: '/_blob/cdb20639da7f0b277d2313efb4cef793', alt: 'Snow peaks above a trail in northwest Yunnan' },
+        { name: 'Sichuan', line: 'Meet the giant pandas, then the lakes and travertine pools of Jiuzhaigou and Huanglong.', img: '/_blob/affce7a1f51cb71cbebd18c4b5690a52', alt: 'Turquoise lakes in Jiuzhaigou' },
+        { name: 'Guangxi', line: 'Wake among the karst peaks of Yangshuo, with Zhuang villages on the Longji terraces.', img: '/_blob/1e2d543a57402d86a0e765408950bc6b', alt: 'Fisherman on the Li River at dusk' },
+        { name: 'Ningxia', line: 'Taste China’s best-kept secret: its finest wines, grown where the Yellow River meets the desert.', img: '/_blob/3128010d8888bf48f0abc68949973af6', alt: 'Camels crossing the Tengger Desert' },
+        { name: 'Beijing', line: 'Explore the imperial city, with unrestored stretches of the Great Wall an hour away.', img: '/_blob/e5d20ce6c93bd7d250553f93e9d6b61a', alt: 'Forbidden City rooftops at sunrise' }
+      ],
+      themes: [
+        { i: 0, name: 'Living cultures', line: 'In Lijiang, Naxi elders still write Dongba, one of the last pictographic scripts in daily use.', journeys: 'In Exploring Yunnan and Royal Guangxi', img1: '/_blob/aac222ca8a59cb30c296d96d340ef1d7', alt1: 'Longji terraces', img2: '/_blob/de261efbe2c7ae2e59a61086dc3b8fef', alt2: 'Naxi elder in a traditional headdress, Lijiang' },
+        { i: 1, name: 'Old routes', line: 'Mule caravans carried tea from Yunnan to Lhasa for a thousand years. Parts of the road can still be walked.', journeys: 'In Exploring Yunnan', img1: '/_blob/e37e3e24fe4737f9f458dab30225efbf', alt1: 'The Jinsha River from the high trail, Tiger Leaping Gorge', img2: '/_blob/cdb20639da7f0b277d2313efb4cef793', alt2: 'Snow peaks in Yunnan' },
+        { i: 2, name: 'Sacred places', line: 'Pilgrims have climbed the stone steps of Mount Emei since the first century.', journeys: 'In Majestic Sichuan and Exploring Yunnan', img1: '/_blob/fe82496dce4020e189cecd041546cf90', alt1: 'Leshan Giant Buddha', img2: '/_blob/659091fdd13e0e4bb5b677d7b24737a9', alt2: 'The Golden Summit of Mount Emei above the clouds' },
+        { i: 3, name: 'Craft and flavour', line: 'In 2025 a red from Ningxia’s Helan Mountains was named Best in Show at the Decanter World Wine Awards, a first for China. Few outside the country have tasted it yet.', journeys: 'In Wine Lovers’ Ningxia and Whisky, Wine and Desert', img1: '/_blob/20564bdf2ff6ffbcdf514ccda6a0bb25', alt1: 'Ningxia winery', img2: '/_blob/2e0524def72ec2b38badf8759a722d54', alt2: 'Amnor vineyard hotel' },
+        { i: 4, name: 'Wild landscapes', line: 'Jiuzhaigou’s lakes are clear to the bottom, coloured blue and green by travertine and algae.', journeys: 'In Majestic Sichuan and Royal Guangxi', img1: '/_blob/1e2d543a57402d86a0e765408950bc6b', alt1: 'Li River at dusk', img2: '/_blob/affce7a1f51cb71cbebd18c4b5690a52', alt2: 'Jiuzhaigou lakes' }
+      ],
+      feature: { title: 'Exploring Yunnan: Old Lijiang to Shangri-La', when: 'Eight nights, Lijiang to Shangri-La', line: 'Travel north from the Naxi old town of Lijiang into Tibetan country, above the upper Yangtze and the Mekong, to the foot of Kawagebo.', img: '/_blob/e6b525bc37492e1fbef4abbeac35ba48', alt: 'Lodge balcony above a Yunnan valley' },
+      journeys: [
+        { title: 'Sichuan & Ningxia: Whisky, Wine and Desert', when: 'Seven nights, Chengdu to the Tengger Desert', line: 'Sample baijiu in Chengdu and visit China’s first single malt whisky distillery beneath Mount Emei, then fly north to Ningxia’s award-winning wine cellars and spend a night among the dunes.', img: '/_blob/fe82496dce4020e189cecd041546cf90', alt: 'Leshan Giant Buddha' },
+        { title: 'Royal Guangxi: Detian Falls, Longji Terraces and Yangshuo', when: 'Eight nights, the Vietnamese border to Yangshuo', line: 'See Detian Falls on the Vietnamese border and the Zhuang villages of the Longji terraces, then spend three nights among Yangshuo’s karst peaks.', img: '/_blob/aac222ca8a59cb30c296d96d340ef1d7', alt: 'Longji rice terraces' },
+        { title: 'Majestic Sichuan: Jiuzhaigou, Huanglong and Mount Emei', when: 'Fifteen nights in the mountains of Sichuan', line: 'Spend two unhurried weeks in the mountains, from the travertine pools of Huanglong to the temple paths of Mount Emei.', img: '/_blob/affce7a1f51cb71cbebd18c4b5690a52', alt: 'Jiuzhaigou lakes' },
+        { title: 'Wine Lovers’ Ningxia', when: 'Four nights, the vineyards and the dunes', line: 'Enjoy private access to the vineyards beneath the Helan Mountains, walk among the tombs of the Western Xia kingdom, and spend two nights in the Tengger Desert.', img: '/_blob/fe73d8a2fbbe862014330b1c95e32e2f', alt: 'Desert hotel in the Tengger Desert' }
+      ],
+      hotels: [
+        { name: 'Six Senses Qing Cheng Mountain', place: 'Dujiangyan, Sichuan', line: 'Courtyard villas in the forest below Qingcheng, one of the birthplaces of Taoism, an hour from Chengdu.', img: '/_blob/1a721bbe6be9de93b8e7efebfac51e16', alt: 'Six Senses Qing Cheng Mountain', virtuoso: true },
+        { name: 'The Upper House', place: 'Chengdu, Sichuan', line: 'Calm, wood-lined rooms beside the Daci Temple, in the old lanes of Taikoo Li.', img: '/_blob/c471786f1c61d44fa73456339a7114b5', alt: 'The Upper House, Chengdu', virtuoso: true },
+        { name: 'Songtsam Lodges', place: 'Northwest Yunnan', line: 'Small lodges run by a Tibetan family, in the high valleys between Lijiang and Shangri-La.', img: '/_blob/e6b525bc37492e1fbef4abbeac35ba48', alt: 'A Songtsam lodge above a Yunnan valley', virtuoso: false },
+        { name: 'Amandayan', place: 'Lijiang, Yunnan', line: 'Courtyard rooms on Lion Hill above the old town of Lijiang, facing Jade Dragon Snow Mountain.', img: '/_blob/faead472e97fd666ec872482d46cc68d', alt: 'Amandayan, Lijiang', virtuoso: false },
+        { name: 'Banyan Tree Yangshuo', place: 'Yangshuo, Guangxi', line: 'Villas facing the karst peaks, a short walk from the Li River.', img: '/_blob/7e7b1f789b51b01ee55ee121a02bfc2f', alt: 'Banyan Tree Yangshuo pool at dusk', virtuoso: false },
+                { name: 'Desert Diamond Hotel', place: 'Tengger Desert, Ningxia', line: 'Glass-walled rooms among the dunes, under very dark skies.', img: '/_blob/fe73d8a2fbbe862014330b1c95e32e2f', alt: 'Desert Diamond Hotel in the Tengger Desert', virtuoso: false }
+      ],
+      books: [
+        { title: 'Forgotten Kingdom', author: 'Peter Goullart, 1955', line: 'Goullart ran a cooperative in Lijiang through the 1940s. Several of the villages he writes about are on the Yunnan journey.' },
+        { title: 'Shadow of the Silk Road', author: 'Colin Thubron, 2006', line: 'Thubron follows the Silk Road overland from Xi’an to the Mediterranean, mostly by bus and on foot.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
