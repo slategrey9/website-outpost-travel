@@ -23,7 +23,7 @@ BREAK = 800          # px: below this the phone layout shows
 SITE = 'https://outposttravel.co'
 
 PAGES = [
-    dict(out='index.html', desk='HomeV5', mob='MobileHomeV5', dest=None, url='/', keep_head=True),
+    dict(out='tools/v5-build/home-v5-preview.html', desk='HomeV5', mob='MobileHomeV5', dest=None, url='/', keep_head=True),
     dict(out='china/index.html', desk='MainV5', mob='MobileV5', dest='China', url='/china/',
          title='Private Journeys in China | Outpost Travel',
          desc='Private, tailor-made journeys in China beyond the big cities: Yunnan, Sichuan, Guangxi, Ningxia and Beijing, planned from Singapore by Outpost Travel.'),
