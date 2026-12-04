@@ -82,6 +82,14 @@
   });
   r.querySelectorAll('[style*="_blob/"]').forEach((el) => log.push('MISSING bg blob in style'));
 
+  // Wide screens: sections without their own full-bleed background or photo stay
+  // in a centred 1440px column, so absolutely placed layouts keep their shape.
+  [...r.children].forEach((c) => {
+    const st = c.getAttribute('style') || '';
+    const bleed = /background/.test(st) || [...c.querySelectorAll('img')].some((im) => /inset:\s*0|width:\s*100%/.test(im.getAttribute('style') || '') && im.closest('section,header,a,div') && im.parentElement === c);
+    if (!bleed) c.classList.add('col');
+  });
+
   // Root: let the page take its natural height at a fixed design width.
   r.style.height = ''; r.style.minWidth = '';
   r.style.width = cfg.width + 'px';

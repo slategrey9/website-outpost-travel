@@ -18,6 +18,7 @@ B = os.path.join(HERE, 'v5-build')
 IMGMAP = json.load(open(os.path.join(HERE, 'v5-src', 'imgmap.json')))
 REWRITE = open(os.path.join(HERE, 'rewrite_v5.js')).read()
 PLACEHOLDERS = ['amandayan-lijiang.jpg']  # photo to come from Aman's media kit
+DESK_SCALE = 0.8   # desktop boards looked too large at 1:1 next to the old pages (Kristin, 4 Dec)
 BREAK = 800          # px: below this the phone layout shows
 SITE = 'https://outposttravel.co'
 
@@ -78,6 +79,7 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
 .v-desk,.v-mob{width:100%}
 .v-desk .frame,.v-mob .frame{margin:0 auto;overflow:hidden}
 .v-desk img,.v-mob img{max-width:none}
+.v-desk .col{max-width:1440px;margin-left:auto;margin-right:auto;box-sizing:border-box}
 @media (max-width:%(m)spx){.v-desk{display:none}}
 @media (min-width:%(b)spx){.v-mob{display:none}}
 .js-menu{cursor:pointer}
@@ -97,7 +99,10 @@ FIT_JS = """
     var w=document.documentElement.clientWidth, desk=w>=%d;
     var f=document.querySelector(desk?'.v-desk .frame':'.v-mob .frame');
     if(!f)return;
-    f.style.zoom=desk?Math.min(w/1440,1.25):Math.min(w/390,1.6);
+    // Desktop: design is 1440px wide shown at SCALE (0.8) of its canvas size, never bigger;
+    // the frame widens to fill the window so photos and bands run edge to edge.
+    if(desk){var z=Math.min(w/1440,1)*%s; f.style.zoom=z; f.style.width=Math.ceil(w/z)+'px';}
+    else f.style.zoom=Math.min(w/390,1.6);
   }
   fit(); addEventListener('resize',fit); addEventListener('orientationchange',fit);
   var m=document.getElementById('site-menu');
@@ -107,7 +112,7 @@ FIT_JS = """
   m.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
   addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
 })();
-""" % BREAK
+""" % (BREAK, DESK_SCALE)
 
 
 def menu(dest):
