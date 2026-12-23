@@ -686,7 +686,9 @@
     .detail-rows > div { display: grid; grid-template-columns: 92px 1fr; gap: 10px; font-size: 0.9rem; line-height: 1.5; padding: 7px 0; border-top: 1px solid var(--border); color: var(--text-mid); }
     .detail-rows > div span:first-child { color: var(--text-light); font-size: 0.8rem; letter-spacing: 0.04em; padding-top: 1px; }
     .detail-rows a { color: var(--green-mid); }
-    .guide-card { margin-top: 20px; }
+    .guide-card { margin-top: 20px; display: grid; grid-template-columns: 180px 1fr; gap: 28px; align-items: start; }
+    .guide-photo { width: 100%; height: 180px; object-fit: cover; object-position: 25% center; display: block; }
+    .guide-body { min-width: 0; }
     .guide-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; margin-bottom: 4px; }
     .guide-phone { font-size: 1rem; color: var(--green-mid); font-weight: 400; }
     .guide-card p { font-size: 0.98rem; line-height: 1.75; color: var(--text-mid); margin-top: 10px; }
@@ -695,10 +697,13 @@
     .rem-card h4 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.3rem; color: var(--green-deep); line-height: 1.25; margin-bottom: 8px; }
     .rem-card p { font-size: 0.95rem; line-height: 1.7; color: var(--text-mid); }
     .rem-card p + p { margin-top: 8px; }
+    .rem-card a { color: var(--green-mid); text-decoration: underline; }
     @media (max-width: 900px) {
       .details-grid { grid-template-columns: 1fr; }
       .detail-card, .guide-card { padding: 20px 18px; }
       .rem-cols { columns: 1; }
+      .guide-card { grid-template-columns: 1fr; gap: 18px; }
+      .guide-photo { width: 140px; height: 140px; }
     }
   </style>
 </head>
@@ -807,10 +812,13 @@
     </div>
 
     <div class="guide-card">
+      <img class="guide-photo" src="images/cn-guide-ray-lei.jpg" alt="Ray Lei, your guide in Sichuan">
+      <div class="guide-body">
       <div class="guide-head">
         <h4>About Ray</h4>
       </div>
       <p>Ray spent ten years as an artist agent at Sony before deciding to trade the corporate world for something closer to home. Born in Luzhou, famous for its baijiu, and now based in Chengdu, she understands the city&rsquo;s hidden corners and evolving character. Ray loves taking travellers to her favourite spots: Cosmo mall for the creative crowd, hidden hotpot joints locals swear by, and of course, the pandas. When she&rsquo;s off the clock, you can find her producing her own pop music or heading out of the city to the nearby mountains.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -824,7 +832,7 @@
     <div class="rem-cols">
       <div class="rem-card">
         <h4>Fill in your arrival card online</h4>
-        <p>To make crossing the border easier and faster, you can fill in the arrival card in advance on the official China NIA website, or through the WeChat or Alipay mini-programs. The paper version is still available on arrival if you prefer.</p>
+        <p>To make crossing the border easier and faster, you can fill in the arrival card in advance on the <a href="https://s.nia.gov.cn/ArrivalCardFillingPC/" target="_blank" rel="noopener">official China NIA website</a>, or through the WeChat or Alipay mini-programs. It is free, so avoid any site that asks for a fee. The paper version is still available on arrival if you prefer.</p>
       </div>
       <div class="rem-card">
         <h4>Set up WeChat and Alipay</h4>
