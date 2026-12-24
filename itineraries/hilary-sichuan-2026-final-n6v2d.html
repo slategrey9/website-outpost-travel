@@ -698,6 +698,13 @@
     .rem-card p { font-size: 0.95rem; line-height: 1.7; color: var(--text-mid); }
     .rem-card p + p { margin-top: 8px; }
     .rem-card a { color: var(--green-mid); text-decoration: underline; }
+    .weather-block { margin-top: 28px; }
+    .weather-block h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.6rem; color: var(--green-deep); margin-bottom: 6px; }
+    .weather-intro { font-size: 0.95rem; line-height: 1.7; color: var(--text-mid); margin-bottom: 16px; max-width: 720px; }
+    .weather-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .weather-grid .rem-card { margin-bottom: 0; }
+    .weather-temp { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: var(--green-mid); margin-bottom: 6px; }
+    @media (max-width: 700px) { .weather-grid { grid-template-columns: 1fr; } }
     @media (max-width: 900px) {
       .details-grid { grid-template-columns: 1fr; }
       .detail-card, .guide-card { padding: 20px 18px; }
@@ -853,6 +860,22 @@
       <div class="rem-card">
         <h4>Tipping</h4>
         <p>Tipping is at your discretion. As a rough guide, guests often tip around USD 15 to 25 per person per day for the guide, and about half of that for the driver.</p>
+      </div>
+    </div>
+    <div class="weather-block">
+      <h3>Weather</h3>
+      <p class="weather-intro">The forecast as of 24 December is dry and cool, with cold, frosty nights. Pack warm layers, plus hats and gloves for the girls.</p>
+      <div class="weather-grid">
+        <div class="rem-card">
+          <h4>Qingcheng Mountain &middot; 26 to 29 December</h4>
+          <div class="weather-temp">Around 7 to 12&deg;C by day, down to about &minus;3&deg;C at night</div>
+          <p>Clear to partly cloudy, with no rain expected. It will feel colder higher up on the mountain.</p>
+        </div>
+        <div class="rem-card">
+          <h4>Chengdu &middot; 29 December to 1 January</h4>
+          <div class="weather-temp">Around 11 to 13&deg;C by day, 2 to 4&deg;C at night</div>
+          <p>Mostly overcast, as is usual for Chengdu in winter, with little chance of rain. Early mornings can be foggy.</p>
+        </div>
       </div>
     </div>
   </div>
